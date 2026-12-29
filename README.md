@@ -73,15 +73,25 @@ Interested in software development, web technologies and building practical appl
 
 ---
 
+
 ## 📊 GitHub Analytics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Mishomoon&show_icons=true&hide_border=true&bg_color=0d1117&title_color=c9a0ff&icon_color=c9a0ff&text_color=c9d1d9&ring_color=c9a0ff" />
+<img
+  src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Mishomoon&theme=github_dark"
+  width="49%"
+  alt="GitHub statistics"
+/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mishomoon&layout=compact&hide_border=true&bg_color=0d1117&title_color=c9a0ff&text_color=c9d1d9" />
+<img
+  src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Mishomoon&theme=github_dark"
+  width="49%"
+  alt="Languages by repository"
+/>
 
 </div>
+
 
 ---
 
@@ -98,7 +108,7 @@ Interested in software development, web technologies and building practical appl
   alt="GitHub Contribution Activity Graph"
 />
 
-### 🐍 Contribution Snake
+### 🐍 Contributions 
 
 <picture>
   <source
