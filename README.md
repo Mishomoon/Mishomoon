@@ -74,23 +74,32 @@ Interested in software development, web technologies and building practical appl
 ---
 
 
+
 ## 📊 GitHub Analytics
 
 <div align="center">
 
-<img
-  src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Mishomoon&theme=github_dark"
-  width="49%"
-  alt="GitHub statistics"
-/>
-
-<img
-  src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Mishomoon&theme=github_dark"
-  width="49%"
-  alt="Languages by repository"
-/>
+<table>
+  <tr>
+    <td width="50%">
+      <img
+        src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Mishomoon&theme=dracula"
+        width="100%"
+        alt="GitHub Statistics"
+      />
+    </td>
+    <td width="50%">
+      <img
+        src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Mishomoon&theme=dracula"
+        width="100%"
+        alt="Top Languages"
+      />
+    </td>
+  </tr>
+</table>
 
 </div>
+
 
 
 ---
