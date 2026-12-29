@@ -1,8 +1,7 @@
 <div align="center">
-  <img src="particle-effect.gif"
-       width="100%"
-       alt="Animated particle effect">
+  <img src="dot-wave.gif" width="100%" alt="Animated dot wave">
 </div>
+
 # Hi 👋, I'm Mashair Jafar
 
 <div align="center">
