@@ -1,7 +1,8 @@
 <div align="center">
   <img
     src="cherry-blossom-loop.gif"
-    width="70%"
+    width="100%"
+    height="110"
     alt="Floating cherry blossoms"
   />
 </div>
