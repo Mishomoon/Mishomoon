@@ -64,7 +64,7 @@ I enjoy creating things with technology, from web applications and user interfac
 - **Cloud Services & Infrastructure**
 - **Full-Stack Application Development**
 - **Database Design & API Integration**
-- **Creative Frontend Experiences**
+- **Software Testing, Automation & AI**
 
 ---
 
