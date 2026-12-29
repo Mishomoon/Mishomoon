@@ -2,23 +2,29 @@
 
 <img src="violet-flower-banner-fixed.gif" width="100%" alt="Animated violet flowers" />
 
-# Mashair Jafar
+<img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=600&size=38&duration=2500&pause=1200&color=C9A0FF&center=true&vCenter=true&width=600&height=65&lines=Mashair+Jafar" alt="Mashair Jafar" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=900&color=C9A0FF&center=true&vCenter=true&width=600&lines=IT+Student+%40+OAMK;Full-Stack+Developer+in+Progress;Building+Ideas+Into+Applications;Exploring+Cloud+%26+Web+Technologies" alt="Typing introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3500&pause=1000&color=E8C4FF&center=true&vCenter=true&width=600&height=35&lines=IT+Student+%40+OAMK;I+enjoy+creating+and+building+things;Software+Development+%7C+Web+Technologies" alt="Introduction" />
 
-[![Portfolio](https://img.shields.io/badge/Explore_My_Portfolio-C9A0FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://personal-portfolio-btv.pages.dev/)
-[![GitHub](https://img.shields.io/badge/GitHub-1B1722?style=for-the-badge&logo=github&logoColor=C9A0FF)](https://github.com/Mishomoon)
-[![Email](https://img.shields.io/badge/Contact_Me-30243D?style=for-the-badge&logo=gmail&logoColor=E8C4FF)](mailto:mashairjafer3@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-c9a0ff?style=for-the-badge&logo=googlechrome&logoColor=white)](https://personal-portfolio-btv.pages.dev/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mishomoon)
+[![Email](https://img.shields.io/badge/Email-e8c4ff?style=for-the-badge&logo=gmail&logoColor=black)](mailto:mashairjafer3@gmail.com)
 
 </div>
 
 ---
 
-<div align="center">
+## 👩🏻‍💻 About Me
 
-[About](#-about-me) · [Skills](#-tech-stack) · [Projects](#-featured-projects) · [Experience](#-what-ive-been-working-on) · [GitHub Activity](#-github-activity) · [Contact](#-lets-connect)
+I'm an Information Technology student at **Oulu University of Applied Sciences (OAMK), Finland**.
 
-</div>
+I enjoy creating digital experiences, developing applications and exploring how technology can turn ideas into practical solutions.
+
+- 🎓 Bachelor of Engineering – Information Technology
+- 💻 Interested in full-stack and web development
+- ☁️ Exploring cloud services and deployment
+- 📍 Oulu, Finland
+
 
 ## 👩🏻‍💻 About Me
 
@@ -62,21 +68,6 @@ I enjoy creating useful digital experiences, exploring new technologies and turn
 
 ## 🚀 Featured Projects
 
-<div align="center">
-
-<a href="https://github.com/trandiem-cmd/movie-theater-management-system">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=trandiem-cmd&repo=movie-theater-management-system&theme=dracula&hide_border=true" alt="RIO Cinema project" />
-</a>
-
-<a href="https://github.com/trandiem-cmd/GFE-Project">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=trandiem-cmd&repo=GFE-Project&theme=dracula&hide_border=true" alt="Gig For Everyone project" />
-</a>
-
-<a href="https://github.com/Mishomoon/Personal-portfolio">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Mishomoon&repo=Personal-portfolio&theme=dracula&hide_border=true" alt="Personal Portfolio project" />
-</a>
-
-</div>
 
 | Project | What I built |
 |---|---|
@@ -135,16 +126,12 @@ Experimenting with creative interfaces, interactive websites and personal projec
 
 ---
 
-## 🌙 Let's Connect
+---
+
+## Contact
 
 <div align="center">
 
-**Always learning. Always building. Always curious.**
-
-<a href="https://personal-portfolio-btv.pages.dev/">Portfolio</a> ·
-<a href="https://github.com/Mishomoon">GitHub</a> ·
-<a href="mailto:mashairjafer3@gmail.com">Email</a>
-
-<sub>Made with curiosity and a little bit of lavender 💜</sub>
+[Portfolio](https://personal-portfolio-btv.pages.dev/) · [GitHub](https://github.com/Mishomoon) · [Email](mailto:mashairjafer3@gmail.com)
 
 </div>
