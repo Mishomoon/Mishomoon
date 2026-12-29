@@ -29,85 +29,42 @@ I enjoy creating things with technology, from web applications and user interfac
 
 ## Technologies
 
-<div align="center">
-
 **Frontend**
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,python" alt="Frontend and programming technologies" />
+<img src="https://skillicons.dev/icons?i=html,css,js,react,python" alt="HTML, CSS, JavaScript, React and Python" />
 
 **Backend & Databases**
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,postgres,mysql" alt="Backend and database technologies" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,postgres,mysql" alt="Node.js, Express, PostgreSQL and MySQL" />
 
-**Cloud & Tools**
+**Cloud & Development Tools**
 
-<img src="https://skillicons.dev/icons?i=azure,kubernetes,git,github,vscode,figma,linux" alt="Cloud and development tools" />
+<img src="https://skillicons.dev/icons?i=azure,kubernetes,git,github,vscode,figma,linux" alt="Azure, Kubernetes, Git, GitHub, VS Code, Figma and Linux" />
 
-</div>
+**Other Technologies**
 
-<p align="center">
-  <code>REST APIs</code> <code>JSON</code> <code>SQL</code> <code>YAML</code> <code>Neon</code> <code>IoT</code> <code>Data Analysis</code>
-</p>
+`REST APIs` `JSON` `SQL` `YAML` `Neon` `IoT` `Data Analysis` `Software Testing`
 
 ---
 
-## Selected Work
+## Selected Projects
 
-<details>
-<summary><b>🎬 RIO Cinema</b> · Full-Stack · Team Project</summary>
-
-A cinema booking and management platform. Customers can browse movies and book tickets, while staff and administrators manage reservations and cinema operations.
-
-**Technologies:** React · Node.js · Express · PostgreSQL · Stripe · TMDB
-
-</details>
-
-<details>
-<summary><b>💼 Gig For Everyone</b> · Web Development · Team Project</summary>
-
-A web platform connecting people who need small local jobs done with workers. Includes gig browsing, job posting, user profiles and authentication.
-
-**Technologies:** HTML · CSS · JavaScript · Node.js · Express · PostgreSQL
-
-[View repository](https://github.com/trandiem-cmd/GFE-Project)
-
-</details>
-
-<details>
-<summary><b>🎮 Interactive Pixel-Art Portfolio</b> · Frontend · Personal Project</summary>
-
-A game-inspired portfolio featuring a pixel-art character, interactive elements, keyboard controls and English/Finnish language support.
-
-**Technologies:** React · JavaScript · CSS · Vite · i18next
-
-</details>
-
-<details>
-<summary><b>🌐 Personal Portfolio</b> · Frontend · Personal Project</summary>
-
-A personal website presenting my background, technical skills, experience and projects through an interactive interface.
-
-**Technologies:** React · JavaScript · Vite · CSS · Formspree
-
-[Visit portfolio](https://personal-portfolio-btv.pages.dev/)
-
-</details>
+| Project | Description | Tech Stack | Links |
+|---|---|---|---|
+| 🎬 **RIO Cinema** | Cinema booking, ticket reservations and management platform. | React, Node.js, Express, PostgreSQL, Stripe, TMDB | [Repository](https://github.com/trandiem-cmd/movie-theater-management-system) · [Live Demo](https://rio-theater-frontend-aqg4hmbje5b4bagb.switzerlandnorth-01.azurewebsites.net/) |
+| 💼 **Gig For Everyone** | Platform connecting people who need small local jobs done with workers. | HTML, CSS, JavaScript, Node.js, Express, PostgreSQL | [Repository](https://github.com/trandiem-cmd/GFE-Project) · [Live Demo](https://gfe-project-frontend3.onrender.com/) |
+| 🎮 **Interactive Pixel-Art Portfolio** | Game-inspired portfolio with interactive features and keyboard controls. | React, JavaScript, CSS, Vite, i18next | [Repository](https://github.com/Mishomoon/my-portfolio) · [Live Demo](https://my-portfolio-cq4.pages.dev/) |
+| 🌐 **Personal Portfolio** | Personal website showcasing my background, skills and projects. | React, JavaScript, Vite, CSS, Formspree | [Repository](https://github.com/Mishomoon/Personal-portfolio) · [Live Demo](https://personal-portfolio-btv.pages.dev/) |
+| 🍰 **Baking Journal** | Personal cookbook and baking journal for collecting recipes and baking ideas. | JavaScript | — |
 
 ---
 
 ## Currently Exploring
 
-<div align="center">
-
-<kbd>01</kbd> **Cloud Services & Infrastructure**
-
-<kbd>02</kbd> **Full-Stack Application Development**
-
-<kbd>03</kbd> **Database Design & API Integration**
-
-<kbd>04</kbd> **Creative Frontend Experiences**
-
-</div>
+- **Cloud Services & Infrastructure**
+- **Full-Stack Application Development**
+- **Database Design & API Integration**
+- **Creative Frontend Experiences**
 
 ---
 
@@ -142,8 +99,6 @@ A personal website presenting my background, technical skills, experience and pr
 
 <div align="center">
 
-[**Portfolio**](https://personal-portfolio-btv.pages.dev/) &nbsp; · &nbsp;
-[**GitHub**](https://github.com/Mishomoon) &nbsp; · &nbsp;
-[**Email**](mailto:mashairjafer3@gmail.com)
+[**Portfolio**](https://personal-portfolio-btv.pages.dev/) · [**GitHub**](https://github.com/Mishomoon) · [**Email**](mailto:mashairjafer3@gmail.com)
 
 </div>
