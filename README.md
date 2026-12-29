@@ -1,10 +1,7 @@
 <div align="center">
-  <img
-    src="cherry-blossom-loop.gif"
-    width="80%"
-    height="200"
-    alt="Floating cherry blossoms"
-  />
+  <img src="violet-flower-banner-fixed.gif"
+       width="100%"
+       alt="Animated violet flowers" />
 </div>
 
 # Hi 👋, I'm Mashair Jafar
