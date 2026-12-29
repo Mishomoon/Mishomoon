@@ -1,5 +1,9 @@
 <div align="center">
-  <img src="dot-wave.gif" width="100%" alt="Animated dot wave">
+  <img
+    src="cherry-blossom-loop.gif"
+    width="100%"
+    alt="Floating cherry blossoms"
+  />
 </div>
 
 # Hi 👋, I'm Mashair Jafar
