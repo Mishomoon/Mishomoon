@@ -85,23 +85,36 @@ Interested in software development, web technologies and building practical appl
 
 ---
 
+
 ## 📈 Contribution Activity
 
 <div align="center">
 
-<h2 align="center">🐍 Contribution Snake</h2>
+### My GitHub Contribution Graph
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/Mishomoon/Mishomoon/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/Mishomoon/Mishomoon/output/github-snake.svg" />
-    <img alt="Contribution Snake"
-      src="https://raw.githubusercontent.com/Mishomoon/Mishomoon/output/github-snake.svg" />
-  </picture>
-</p>
+<img
+  src="https://github-readme-activity-graph.vercel.app/graph?username=Mishomoon&bg_color=0d1117&color=c9a0ff&line=c9a0ff&point=e8c4ff&area=true&hide_border=true"
+  width="100%"
+  alt="GitHub Contribution Activity Graph"
+/>
 
+### 🐍 Contribution Snake
+
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/Mishomoon/Mishomoon/output/github-snake-dark.svg"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/Mishomoon/Mishomoon/output/github-snake.svg"
+  />
+  <img
+    alt="GitHub Contribution Snake"
+    src="https://raw.githubusercontent.com/Mishomoon/Mishomoon/output/github-snake.svg"
+    width="100%"
+  />
+</picture>
 
 </div>
 
