@@ -1,3 +1,8 @@
+<div align="center">
+  <img src="particle-effect.gif"
+       width="100%"
+       alt="Animated particle effect">
+</div>
 # Hi 👋, I'm Mashair Jafar
 
 <div align="center">
