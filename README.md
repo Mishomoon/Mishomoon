@@ -1,0 +1,95 @@
+# Hi 👋, I'm Mashair Jafar
+
+<div align="center">
+
+### IT Student @ OAMK | Software Development
+
+**Full-Stack Development · Cloud Technologies · Web Applications**
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-c9a0ff?style=for-the-badge&logo=googlechrome&logoColor=white)](https://personal-portfolio-btv.pages.dev/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mishomoon)
+[![Email](https://img.shields.io/badge/Email-e8c4ff?style=for-the-badge&logo=gmail&logoColor=black)](mailto:mashairjafer3@gmail.com)
+
+</div>
+
+---
+
+## 👩‍💻 About Me
+
+I'm an Information Technology student at **Oulu University of Applied Sciences (OAMK), Finland**.
+
+Interested in software development, web technologies and building practical applications. I enjoy working on both individual and collaborative projects while continuously expanding my technical skills.
+
+- 🎓 Bachelor of Engineering – Information Technology
+- 💻 Focus: Web & Full-Stack Development
+- ☁️ Exploring Cloud Services and Deployment
+- 📍 Oulu, Finland
+
+---
+
+## 🛠️ Tech Stack
+
+### Languages & Frontend
+
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,python" />
+</p>
+
+### Backend & Database
+
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,postgres,mysql" />
+</p>
+
+### Cloud, Tools & Platforms
+
+<p>
+<img src="https://skillicons.dev/icons?i=azure,kubernetes,git,github,vscode,figma,linux" />
+</p>
+
+### Other Technologies
+
+`REST APIs` `JSON` `SQL` `YAML` `Neon` `IoT` `Data Analysis` `Software Testing`
+
+---
+
+## 🚀 Featured Projects
+
+| Project | Description | Type |
+|---|---|---|
+| **RIO Cinema** | Full-stack cinema booking and management platform | Team |
+| **Gig For Everyone** | Local gig and job marketplace | Team |
+| **Interactive Pixel-Art Portfolio** | Interactive portfolio with game-inspired features | Personal |
+| **Personal Portfolio** | Developer portfolio website | Personal |
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Mishomoon&show_icons=true&hide_border=true&bg_color=0d1117&title_color=c9a0ff&icon_color=c9a0ff&text_color=c9d1d9&ring_color=c9a0ff" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mishomoon&layout=compact&hide_border=true&bg_color=0d1117&title_color=c9a0ff&text_color=c9d1d9" />
+
+</div>
+
+---
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Mishomoon&bg_color=0d1117&color=c9a0ff&line=9b72cf&point=e8c4ff&area=true&hide_border=true" width="100%" />
+
+</div>
+
+---
+
+<div align="center">
+
+**Let's connect and build something meaningful.**
+
+[Portfolio](https://personal-portfolio-btv.pages.dev/) · [GitHub](https://github.com/Mishomoon) · [Email](mailto:mashairjafer3@gmail.com)
+
+</div>
