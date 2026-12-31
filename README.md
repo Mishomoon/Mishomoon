@@ -1,9 +1,14 @@
+<div align="center">
 
 <img src="whale-shark-lavender-banner.gif" width="100%" alt="Animated purple whale shark" />
+
+<br/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=700&size=40&duration=2800&pause=1800&color=D8B4FF&center=true&vCenter=true&width=650&height=75&lines=Mashair+Jafar" alt="Mashair Jafar" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3500&pause=1200&color=725B89&center=true&vCenter=true&width=650&height=35&lines=Information+Technology+Student+%40+OAMK;Software+Development+%7C+Web+Technologies;Creating+and+building+digital+experiences" alt="Introduction" />
+
+<br/>
 
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-C9A0FF?style=flat-square&logo=googlechrome&logoColor=white)](https://personal-portfolio-btv.pages.dev/)
 [![GitHub](https://img.shields.io/badge/GITHUB-211B29?style=flat-square&logo=github&logoColor=C9A0FF)](https://github.com/Mishomoon)
