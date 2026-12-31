@@ -1,10 +1,10 @@
  <div align="center">
 
-<img src="violet-flower-banner-fixed.gif" width="100%" alt="Animated violet flowers" />
+<img src="whale-shark-lavender-banner.gif" width="100%" alt="Animated purple whale shark" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=600&size=40&duration=2800&pause=1800&color=C9A0FF&center=true&vCenter=true&width=650&height=75&lines=Mashair+Jafar" alt="Mashair Jafar" />
+<img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=600&size=40&duration=2800&pause=1800&color=49345F&center=true&vCenter=true&width=650&height=75&lines=Mashair+Jafar" alt="Mashair Jafar" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3500&pause=1200&color=E8C4FF&center=true&vCenter=true&width=650&height=35&lines=Information+Technology+Student+%40+OAMK;Software+Development+%7C+Web+Technologies;Creating+and+building+digital+experiences" alt="Introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3500&pause=1200&color=725B89&center=true&vCenter=true&width=650&height=35&lines=Information+Technology+Student+%40+OAMK;Software+Development+%7C+Web+Technologies;Creating+and+building+digital+experiences" alt="Introduction" />
 
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-C9A0FF?style=flat-square&logo=googlechrome&logoColor=white)](https://personal-portfolio-btv.pages.dev/)
 [![GitHub](https://img.shields.io/badge/GITHUB-211B29?style=flat-square&logo=github&logoColor=C9A0FF)](https://github.com/Mishomoon)
@@ -49,14 +49,46 @@ I enjoy creating things with technology, from web applications and user interfac
 
 ## Selected Projects
 
-| Project | Description | Tech Stack | Links |
-|---|---|---|---|
-| 🎬 **RIO Cinema** | Cinema booking, ticket reservations and management platform. | React, Node.js, Express, PostgreSQL, Stripe, TMDB | [Repository](https://github.com/trandiem-cmd/movie-theater-management-system) · [Live Demo](https://rio-theater-frontend-aqg4hmbje5b4bagb.switzerlandnorth-01.azurewebsites.net/) |
-| 💼 **Gig For Everyone** | Platform connecting people who need small local jobs done with workers. | HTML, CSS, JavaScript, Node.js, Express, PostgreSQL | [Repository](https://github.com/trandiem-cmd/GFE-Project) · [Live Demo](https://gfe-project-frontend3.onrender.com/) |
-| 🎮 **Interactive Pixel-Art Portfolio** | Game-inspired portfolio with interactive features and keyboard controls. | React, JavaScript, CSS, Vite, i18next | [Repository](https://github.com/Mishomoon/my-portfolio) · [Live Demo](https://my-portfolio-cq4.pages.dev/) |
-| 🌐 **Personal Portfolio** | Personal website showcasing my background, skills and projects. | React, JavaScript, Vite, CSS, Formspree | [Repository](https://github.com/Mishomoon/Personal-portfolio) · [Live Demo](https://personal-portfolio-btv.pages.dev/) |
-| 🍰 **Baking Journal** | Personal cookbook and baking journal for collecting recipes and baking ideas. | JavaScript | — |
+### 01 / RIO Cinema
+Cinema booking, ticket reservations and management platform.
 
+`React` `Node.js` `Express` `PostgreSQL` `Stripe` `TMDB`
+
+[GitHub Repository ↗](https://github.com/trandiem-cmd/movie-theater-management-system) · [Live Demo ↗](https://rio-theater-frontend-aqg4hmbje5b4bagb.switzerlandnorth-01.azurewebsites.net/)
+
+---
+
+### 02 / Gig For Everyone
+A platform connecting people who need small local jobs done with workers.
+
+`HTML` `CSS` `JavaScript` `Node.js` `Express` `PostgreSQL`
+
+[GitHub Repository ↗](https://github.com/trandiem-cmd/GFE-Project) · [Live Demo ↗](https://gfe-project-frontend3.onrender.com/)
+
+---
+
+### 03 / Interactive Pixel-Art Portfolio
+A game-inspired portfolio with interactive features and keyboard controls.
+
+`React` `JavaScript` `CSS` `Vite` `i18next`
+
+[GitHub Repository ↗](https://github.com/Mishomoon/my-portfolio) · [Live Demo ↗](https://my-portfolio-cq4.pages.dev/)
+
+---
+
+### 04 / Personal Portfolio
+A personal website showcasing my background, skills and projects.
+
+`React` `JavaScript` `Vite` `CSS` `Formspree`
+
+[GitHub Repository ↗](https://github.com/Mishomoon/Personal-portfolio) · [Live Demo ↗](https://personal-portfolio-btv.pages.dev/)
+
+---
+
+### 05 / Baking Journal
+A personal cookbook and baking journal for collecting recipes and baking ideas.
+
+`JavaScript`
 ---
 
 ## Currently Exploring
