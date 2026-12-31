@@ -80,6 +80,17 @@ I enjoy creating things with technology, from web applications and user interfac
 <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Mishomoon&bg_color=0d1117&color=c9a0ff&line=c9a0ff&point=e8c4ff&area=true&hide_border=true" alt="GitHub contribution activity" />
 
 </div>
+## Playable Signal
+
+<div align="center">
+
+<a href="https://github.com/Mishomoon">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Mishomoon&bg_color=0d1117&color=c9a0ff&line=c9a0ff&point=e8c4ff&area=true&hide_border=true&custom_title=PLAYABLE%20SIGNAL" width="100%" alt="Playable GitHub contribution signal" />
+</a>
+
+<sub>◈ SIGNAL ACTIVE · LIVE CONTRIBUTION DATA · MASHair JAFAR</sub>
+
+</div>
 
 ### Contribution Snake
 
