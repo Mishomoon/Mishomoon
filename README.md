@@ -104,7 +104,6 @@ A personal website showcasing my background, skills and development projects.
 
 A personal cookbook and baking journal for organising recipes and baking ideas.
 
-**Built with:** JavaScript
 
 </details>
 
